@@ -1,1 +1,1 @@
-Displays options menu
+Displays [Options menu](#options-menu) which items can be [navigated](#navigation) by keys
