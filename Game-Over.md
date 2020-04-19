@@ -1,1 +1,1 @@
-Displays `Game Over` label with `Score: 870` underneath.
+Displays `Game Over` label with `Score: 870` underneath
