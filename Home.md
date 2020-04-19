@@ -1,4 +1,3 @@
-# Home page
 Displays [Main menu](#main-menu) which items can be [navigated](#navigation) by keys
 ## Main menu
 Contains next items:
